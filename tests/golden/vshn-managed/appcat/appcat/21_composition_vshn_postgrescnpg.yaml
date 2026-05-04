@@ -54,7 +54,7 @@ spec:
           ignoreNamespaceForBilling: vshn-test
           imageTag: 7a5731ed730c1f2c70144ea4291880704e7443df
           isOpenshift: 'true'
-          kubectl_image: docker.io/bitnamilegacy/kubectl:1.25.15
+          kubectl_image: docker.io/bitnamilegacy/kubectl:1.33.4
           loadbalancerAnnotations: |
             foo: bar
           maintenanceSA: helm-based-service-maintenance

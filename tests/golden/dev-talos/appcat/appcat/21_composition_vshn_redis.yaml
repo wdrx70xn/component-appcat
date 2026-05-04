@@ -52,7 +52,7 @@ spec:
           imageRepositoryPrefix: vshn
           imageTag: 7a5731ed730c1f2c70144ea4291880704e7443df
           isOpenshift: 'false'
-          kubectl_image: docker.io/bitnamilegacy/kubectl:1.25.15
+          kubectl_image: docker.io/bitnamilegacy/kubectl:1.33.4
           maintenanceSA: helm-based-service-maintenance
           maintenanceURL: https://ghcr.io/v2/vshn/redis/tags/list?page_size=100
           minimumRevisionAge: 168h
